@@ -1,3 +1,7 @@
+import type {
+  MatchHomesRequest, MatchHomesResponse, MatchPeopleRequest, MatchPeopleResponse,
+} from '@matching/api';
+
 import { supabase } from './supabase';
 
 async function call<T>(name: string, body: Record<string, unknown>): Promise<T> {
@@ -17,4 +21,9 @@ export const api = {
   verifyIdentity: (idImagePath: string, selfiePath: string) =>
     call<{ status: 'passed' | 'failed' | 'manual_review' }>('verify-identity', { idImagePath, selfiePath }),
   call,
+};
+
+export const matchApi = {
+  people: (req: MatchPeopleRequest = {}) => call<MatchPeopleResponse>('match-people', { ...req }),
+  homes: (req: MatchHomesRequest = {}) => call<MatchHomesResponse>('match-homes', { ...req }),
 };
