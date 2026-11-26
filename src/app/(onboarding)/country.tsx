@@ -2,6 +2,7 @@ import { useRouter } from 'expo-router';
 import { useEffect, useRef } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
+import { supabase } from '@/lib/supabase';
 import { useOnboardingDraft } from '@/onboarding/draft';
 import { goToStep, StepScaffold } from '@/onboarding/StepScaffold';
 import { tokens } from '@/theme/tokens';
@@ -40,6 +41,9 @@ export default function Country() {
           </Pressable>
         ))}
       </View>
+      <Pressable onPress={() => supabase.auth.signOut()} accessibilityRole="button" style={{ marginTop: tokens.spacing.xl }}>
+        <Text style={{ color: tokens.colors.muted, textAlign: 'center' }}>Not you? Sign out</Text>
+      </Pressable>
     </StepScaffold>
   );
 }

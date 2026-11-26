@@ -18,7 +18,10 @@ export function StepScaffold({ step, title, subtitle, canContinue = true, onNext
 }) {
   const router = useRouter();
   const setLastStep = useOnboardingDraft((s) => s.setLastStep);
-  useEffect(() => setLastStep(step), [setLastStep, step]);
+  // Braces matter: persist's set returns a Promise, and an effect may only return a cleanup function.
+  useEffect(() => {
+    setLastStep(step);
+  }, [setLastStep, step]);
 
   const index = ONBOARDING_STEPS.indexOf(step);
   const progress = (index + 1) / ONBOARDING_STEPS.length;
