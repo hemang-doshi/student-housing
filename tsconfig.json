@@ -8,6 +8,9 @@
       ],
       "@/assets/*": [
         "./assets/*"
+      ],
+      "@matching/*": [
+        "./supabase/functions/_shared/matching/*"
       ]
     },
     "types": [
