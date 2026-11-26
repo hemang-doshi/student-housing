@@ -40,13 +40,13 @@ create policy "own lifestyle" on public.lifestyle for all to authenticated using
 -- Swipes
 create policy "own swipes read" on public.swipes for select to authenticated using (swiper_id = auth.uid());
 create policy "own swipes insert" on public.swipes for insert to authenticated
-  with check (swiper_id = auth.uid() and not public.is_blocked(swiper_id, target_id));
+  with check (swiper_id = auth.uid() and not private.is_blocked(swiper_id, target_id));
 
 -- Matches, conversations, messages: members only, while nobody has blocked.
 create function public.is_match_member(m uuid) returns boolean
   language sql stable security definer set search_path = public as $$
   select exists (select 1 from public.matches x
-    where x.id = m and auth.uid() in (x.user_a, x.user_b) and not public.is_blocked(x.user_a, x.user_b));
+    where x.id = m and auth.uid() in (x.user_a, x.user_b) and not private.is_blocked(x.user_a, x.user_b));
 $$;
 create function public.is_conversation_member(c uuid) returns boolean
   language sql stable security definer set search_path = public as $$
@@ -69,8 +69,8 @@ create policy "log own events" on public.events for insert to authenticated with
 
 -- Verification records: owner reads; only the service role writes.
 create policy "own verifications" on public.verifications for select to authenticated using (user_id = auth.uid());
-create policy "own codes" on public.verification_codes for select to authenticated using (user_id = auth.uid());
-revoke select (code_hash) on public.verification_codes from authenticated;
+-- verification_codes: no client access at all (a readable hash of a 6-digit code is crackable offline).
+revoke all on public.verification_codes from authenticated, anon;
 
 -- Realtime
 alter publication supabase_realtime add table public.messages, public.matches;

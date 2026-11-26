@@ -23,6 +23,7 @@ async function tempUser(tag: string): Promise<U> {
   return { id: data.user.id, c };
 }
 
+const must = <T extends { error: unknown }>(r: T) => { if (r.error) throw r.error; return r; };
 const like = (u: U, t: U) => u.c.from('swipes').insert({ swiper_id: u.id, target_id: t.id, direction: 'like' });
 const pairFilter = (a: U, b: U) => {
   const [x, y] = a.id < b.id ? [a.id, b.id] : [b.id, a.id];
@@ -78,6 +79,29 @@ async function main() {
   // events: own only
   assertEquals((await A.c.from('events').insert({ user_id: A.id, type: 'view_profile' })).error, null);
   assert((await A.c.from('events').insert({ user_id: B.id, type: 'view_profile' })).error, 'event spoof');
+
+  // review fixes ------------------------------------------------------------
+  // verification code hashes are not readable by their owner
+  must(await service.from('verification_codes').insert({ user_id: A.id, email: 'a@x.in', code_hash: 'h', expires_at: new Date(Date.now() + 6e5).toISOString() }));
+  const codes = await A.c.from('verification_codes').select('*');
+  assert(codes.error || codes.data?.length === 0, 'code hash hidden');
+  // onboarding can't complete without a date of birth (18+ gate)
+  const D = await tempUser('d');
+  assert((await D.c.from('profiles').update({ first_name: 'D', onboarding_completed: true }).eq('id', D.id)).error, 'dob required');
+  // block-relationship helper is not callable as an RPC
+  assert((await A.c.rpc('is_blocked', { a: A.id, b: B.id })).error, 'is_blocked not exposed');
+  // simultaneous likes still produce exactly one match
+  const E = await tempUser('e'), G = await tempUser('g');
+  for (const u of [E, G]) await u.c.from('profiles').update({ first_name: 'X', dob: '2001-01-01', onboarding_completed: true }).eq('id', u.id);
+  await Promise.all([like(E, G), like(G, E)]);
+  assertEquals((await pairFilter(E, G)).data?.length, 1, 'concurrent likes match');
+  // uploads work without upsert; id-checks are write+delete only for the owner
+  const png = new Uint8Array([137, 80, 78, 71]);
+  assertEquals((await A.c.storage.from('avatars').upload(`${A.id}/t.png`, png, { contentType: 'image/png', upsert: false })).error, null);
+  assertEquals((await A.c.storage.from('id-checks').upload(`${A.id}/t-id.jpg`, png, { contentType: 'image/jpeg', upsert: false })).error, null);
+  assert((await A.c.storage.from('id-checks').download(`${A.id}/t-id.jpg`)).error, 'id-checks unreadable');
+  assertEquals((await A.c.storage.from('id-checks').remove([`${A.id}/t-id.jpg`])).error, null);
+  await service.storage.from('avatars').remove([`${A.id}/t.png`]);
 
   // delete-account: a third user matches A, then deletes themself; everything of theirs is gone
   const C = await tempUser('c');

@@ -7,7 +7,7 @@ import { logEvent } from '@/lib/events';
 import { uploadFile } from '@/lib/storage';
 import { supabase } from '@/lib/supabase';
 
-import { isClosedError, type Message, mergeMessages } from './messages';
+import { conversationState, isClosedError, type Message, mergeMessages } from './messages';
 
 export type SendInput = { kind: 'text'; body: string } | { kind: 'image'; localUri: string } | { kind: 'property'; propertyId: string };
 
@@ -43,9 +43,9 @@ export function useMessages(conversationId: string) {
   const conv = useQuery({
     queryKey: ['conversation', conversationId],
     refetchInterval: 15_000,
-    queryFn: async () => (await supabase.from('conversations').select('id').eq('id', conversationId).maybeSingle()).data,
+    queryFn: async () => conversationState(await supabase.from('conversations').select('id').eq('id', conversationId).maybeSingle()),
   });
-  useEffect(() => { if (conv.isFetched && !conv.data) setClosed(true); }, [conv.isFetched, conv.data]);
+  useEffect(() => { if (conv.data === 'closed') setClosed(true); }, [conv.data]);
 
   useEffect(() => {
     const ch = supabase

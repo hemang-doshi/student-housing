@@ -15,6 +15,9 @@ declare
   m uuid;
 begin
   if new.direction <> 'like' then return new; end if;
+  -- Serialise the pair so two simultaneous likes can't both miss each other (READ COMMITTED);
+  -- after the lock, the next statement's snapshot sees the other side's committed like.
+  perform pg_advisory_xact_lock(hashtextextended(least(new.swiper_id, new.target_id)::text || greatest(new.swiper_id, new.target_id)::text, 0));
   if exists (select 1 from public.swipes s
              where s.swiper_id = new.target_id and s.target_id = new.swiper_id and s.direction = 'like') then
     insert into public.matches (user_a, user_b)

@@ -213,6 +213,9 @@ begin
   if new.dob is not null and new.dob > (current_date - interval '18 years') then
     raise exception 'must be 18 or older' using errcode = 'check_violation';
   end if;
+  if new.onboarding_completed and new.dob is null then
+    raise exception 'date of birth required' using errcode = 'check_violation';
+  end if;
   new.updated_at := now();
   return new;
 end $$;
@@ -220,7 +223,12 @@ create trigger profiles_adult before insert or update on public.profiles
   for each row execute function public.enforce_adult();
 
 -- Public view of a profile: no dob, email or phone; age instead.
-create function public.is_blocked(a uuid, b uuid) returns boolean
+-- Helpers live in a schema PostgREST does not expose, so they can't be called as RPCs
+-- (is_blocked(a, b) would otherwise reveal whether any two users blocked each other).
+create schema if not exists private;
+grant usage on schema private to authenticated;
+
+create function private.is_blocked(a uuid, b uuid) returns boolean
   language sql stable security definer set search_path = public as $$
   select exists (select 1 from public.blocks
     where (blocker_id = a and blocked_id = b) or (blocker_id = b and blocked_id = a));
@@ -232,4 +240,6 @@ create view public.public_profiles with (security_barrier = true) as
          p.university_verified, p.identity_verified, p.phone_verified, p.is_demo, p.onboarding_completed
   from public.profiles p
   left join public.universities u on u.id = p.university_id
-  where auth.uid() is not null and not public.is_blocked(auth.uid(), p.id);
+  where auth.uid() is not null
+    and not private.is_blocked(auth.uid(), p.id)
+    and (not p.is_demo or (select demo_mode from public.app_settings where id));

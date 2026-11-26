@@ -8,6 +8,8 @@ import { useSession } from '@/auth/SessionProvider';
 import { Body, Button, Chip, ChipRow, ErrorText, Screen, Subtitle, Title } from '@/components/ui';
 import { api } from '@/lib/api';
 import { uploadFile } from '@/lib/storage';
+import { supabase } from '@/lib/supabase';
+import { submitIdentity } from '@/verify/submitIdentity';
 import { tokens } from '@/theme/tokens';
 
 const ID_TYPES = [
@@ -44,10 +46,11 @@ export default function VerifyIdentity() {
     if (!session || !idUri || !selfieUri) return;
     setBusy(true); setError(null);
     try {
-      const stamp = Date.now();
-      const idPath = await uploadFile('id-checks', `${session.user.id}/${stamp}-id.jpg`, idUri);
-      const selfiePath = await uploadFile('id-checks', `${session.user.id}/${stamp}-selfie.jpg`, selfieUri);
-      const r = await api.verifyIdentity(idPath, selfiePath);
+      const r = await submitIdentity(session.user.id, idUri, selfieUri, {
+        upload: (b, p, u) => uploadFile(b, p, u),
+        remove: async (paths) => { await supabase.storage.from('id-checks').remove(paths); },
+        verify: api.verifyIdentity,
+      });
       setResult(r.status);
       await refreshProfile();
     } catch (e) {

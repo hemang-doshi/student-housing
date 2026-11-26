@@ -23,3 +23,9 @@ export function isClosedError(e: { code?: string; message?: string } | null | un
   if (!e) return false;
   return e.code === '42501' || /row-level security/i.test(e.message ?? '');
 }
+
+/** RLS hides a conversation once either side blocks; a failed read (offline, 5xx) says nothing. */
+export function conversationState(r: { data: unknown; error: unknown }): 'open' | 'closed' | 'unknown' {
+  if (r.error) return 'unknown';
+  return r.data ? 'open' : 'closed';
+}

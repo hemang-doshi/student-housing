@@ -9,7 +9,7 @@ export function avatarUrl(pathOrUrl?: string | null): string | undefined {
 
 export async function uploadFile(bucket: string, path: string, localUri: string, contentType = 'image/jpeg') {
   const body = await (await fetch(localUri)).arrayBuffer();
-  const { error } = await supabase.storage.from(bucket).upload(path, body, { contentType, upsert: true });
+  const { error } = await supabase.storage.from(bucket).upload(path, body, { contentType, upsert: false });
   if (error) throw error;
   return path;
 }

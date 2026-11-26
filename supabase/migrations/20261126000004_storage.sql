@@ -24,3 +24,6 @@ create policy "chat images write" on storage.objects for insert to authenticated
 -- id-checks: owner uploads under <uid>/; nobody but the service role reads.
 create policy "id checks upload" on storage.objects for insert to authenticated
   with check (bucket_id = 'id-checks' and (storage.foldername(name))[1] = auth.uid()::text);
+-- owners may delete their own uploads (client-side cleanup when a check can't run); still no read
+create policy "id checks delete own" on storage.objects for delete to authenticated
+  using (bucket_id = 'id-checks' and (storage.foldername(name))[1] = auth.uid()::text);

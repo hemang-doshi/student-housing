@@ -1,4 +1,4 @@
-import { isClosedError, mergeMessages, type Message } from './messages';
+import { conversationState, isClosedError, mergeMessages, type Message } from './messages';
 
 const msg = (id: string, t: string, extra: Partial<Message> = {}): Message =>
   ({ id, conversation_id: 'c1', sender_id: 'u1', kind: 'text', body: id, image_path: null, property_id: null, created_at: t, ...extra });
@@ -21,5 +21,13 @@ describe('isClosedError', () => {
     expect(isClosedError({ code: '42501', message: 'new row violates row-level security policy' })).toBe(true);
     expect(isClosedError({ code: 'PGRST301', message: 'jwt expired' })).toBe(false);
     expect(isClosedError(null)).toBe(false);
+  });
+});
+
+describe('conversationState', () => {
+  it('only a successful empty read means closed; errors are unknown', () => {
+    expect(conversationState({ data: { id: 'c1' }, error: null })).toBe('open');
+    expect(conversationState({ data: null, error: null })).toBe('closed');
+    expect(conversationState({ data: null, error: { message: 'Network request failed' } })).toBe('unknown');
   });
 });
