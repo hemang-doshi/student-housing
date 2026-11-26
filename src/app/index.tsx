@@ -2,16 +2,21 @@ import { Redirect } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
+import { routeFor } from '@/auth/route';
+import { useSession } from '@/auth/SessionProvider';
 import { tokens } from '@/theme/tokens';
 
 export default function Splash() {
-  const [done, setDone] = useState(false);
+  const { session, profile, loading } = useSession();
+  const [minTimeDone, setMinTimeDone] = useState(false);
   useEffect(() => {
-    const t = setTimeout(() => setDone(true), 1200);
+    const t = setTimeout(() => setMinTimeDone(true), 1200);
     return () => clearTimeout(t);
   }, []);
 
-  if (done) return <Redirect href="/(auth)/sign-in" />;
+  if (minTimeDone && !loading) {
+    return <Redirect href={routeFor({ session: Boolean(session), onboardingCompleted: profile?.onboardingCompleted ?? null })} />;
+  }
 
   return (
     <View style={styles.root}>
