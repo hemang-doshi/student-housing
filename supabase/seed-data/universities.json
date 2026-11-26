@@ -1,0 +1,12 @@
+[
+  { "id": "christ", "name": "Christ University", "emailDomains": ["christuniversity.in"], "nearAreas": ["koramangala", "btm", "hsr"] },
+  { "id": "jain", "name": "Jain University", "emailDomains": ["jainuniversity.ac.in"], "nearAreas": ["jayanagar", "btm"] },
+  { "id": "pes", "name": "PES University", "emailDomains": ["pes.edu"], "nearAreas": ["banashankari", "jayanagar", "hosur_road"] },
+  { "id": "rvce", "name": "RV College of Engineering", "emailDomains": ["rvce.edu.in"], "nearAreas": ["rr_nagar", "kengeri"] },
+  { "id": "iisc", "name": "IISc Bengaluru", "emailDomains": ["iisc.ac.in"], "nearAreas": ["malleshwaram", "hebbal"] },
+  { "id": "bmsce", "name": "BMS College of Engineering", "emailDomains": ["bmsce.ac.in"], "nearAreas": ["jayanagar", "banashankari"] },
+  { "id": "sju", "name": "St. Joseph's University", "emailDomains": ["sju.edu.in"], "nearAreas": ["koramangala", "indiranagar"] },
+  { "id": "mcc", "name": "Mount Carmel College", "emailDomains": ["mccblr.edu.in"], "nearAreas": ["malleshwaram"] },
+  { "id": "msrit", "name": "M S Ramaiah Institute of Technology", "emailDomains": ["msrit.edu"], "nearAreas": ["malleshwaram", "hebbal"] },
+  { "id": "apu", "name": "Azim Premji University", "emailDomains": ["apu.edu.in"], "nearAreas": ["hsr", "hosur_road"] }
+]

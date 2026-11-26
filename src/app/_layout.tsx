@@ -21,8 +21,9 @@ function Gate() {
     const group = segments[0];
     const inAuth = group === '(auth)';
     const inOnboarding = group === '(onboarding)';
+    const inVerify = group === 'verify'; // reachable both during onboarding and from the profile
     if (!session && !inAuth) router.replace(target);
-    else if (session && profile && !profile.onboardingCompleted && !inOnboarding) router.replace(target);
+    else if (session && profile && !profile.onboardingCompleted && !inOnboarding && !inVerify) router.replace(target);
     else if (session && profile?.onboardingCompleted && (inAuth || inOnboarding)) router.replace(target);
   }, [session, profile, loading, segments, router]);
 
