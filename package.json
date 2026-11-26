@@ -66,6 +66,13 @@
       "/node_modules/",
       "/supabase/",
       "/scripts/"
+    ],
+    "moduleNameMapper": {
+      "^@/(.*)$": "<rootDir>/src/$1",
+      "^@matching/(.*)$": "<rootDir>/supabase/functions/_shared/matching/$1"
+    },
+    "setupFiles": [
+      "<rootDir>/jest.setup.js"
     ]
   }
 }
