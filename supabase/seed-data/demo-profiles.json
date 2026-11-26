@@ -1,0 +1,2012 @@
+[
+  {
+    "email": "demo01@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Ananya",
+      "dob": "2003-06-16",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Ananya0&size=256",
+      "university_id": "christ",
+      "course": "BSc Psychology",
+      "study_year": 3,
+      "graduation_year": 2028,
+      "bio": "Night owl, coder, keeps the kitchen clean.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "btm",
+        "koramangala"
+      ],
+      "near_university": true,
+      "budget_min": 20000,
+      "budget_max": 26000,
+      "move_in": "2027-07-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 1,
+      "sleep": "normal",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "never",
+      "smoking": "non",
+      "food": "vegan",
+      "pets": "no",
+      "study": "quiet",
+      "personality": "balance",
+      "deal_breakers": {
+        "food": true,
+        "pets": true
+      }
+    }
+  },
+  {
+    "email": "demo02@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Aarav",
+      "dob": "2004-12-12",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Aarav1&size=256",
+      "university_id": "jain",
+      "course": "MTech AI",
+      "study_year": 1,
+      "graduation_year": 2027,
+      "bio": "Into music, board games and filter coffee.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "btm",
+        "jayanagar",
+        "hosur_road"
+      ],
+      "near_university": false,
+      "budget_min": 18000,
+      "budget_max": 24000,
+      "move_in": "2026-12-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "early",
+      "noise": "quiet",
+      "social": "balanced",
+      "guests": "often",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "balance",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo03@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Diya",
+      "dob": "2001-05-14",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Diya2&size=256",
+      "university_id": "pes",
+      "course": "MBA",
+      "study_year": 2,
+      "graduation_year": 2029,
+      "bio": "From Delhi, new to Bengaluru, happy to explore.",
+      "university_verified": false,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "banashankari",
+        "rr_nagar"
+      ],
+      "near_university": false,
+      "budget_min": 16000,
+      "budget_max": 24000,
+      "move_in": "2027-07-01",
+      "duration_months": null,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "often",
+      "smoking": "non",
+      "food": "no_pref",
+      "pets": "no",
+      "study": "normal",
+      "personality": "hang_out",
+      "deal_breakers": {
+        "smoking": true,
+        "pets": true
+      }
+    }
+  },
+  {
+    "email": "demo04@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Arjun",
+      "dob": "2003-12-04",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Arjun3&size=256",
+      "university_id": "rvce",
+      "course": "BBA",
+      "study_year": 3,
+      "graduation_year": 2030,
+      "bio": "Love trekking and dogs.",
+      "university_verified": false,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "rr_nagar",
+        "kengeri",
+        "btm"
+      ],
+      "near_university": true,
+      "budget_min": 10000,
+      "budget_max": 16000,
+      "move_in": "2027-06-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 5,
+      "sleep": "early",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "never",
+      "smoking": "non",
+      "food": "no_pref",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo05@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Ishita",
+      "dob": "2000-12-13",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Ishita4&size=256",
+      "university_id": "iisc",
+      "course": "BBA",
+      "study_year": 3,
+      "graduation_year": 2029,
+      "bio": "Quiet most days, gym in the mornings.",
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "malleshwaram",
+        "hebbal"
+      ],
+      "near_university": false,
+      "budget_min": 22000,
+      "budget_max": 31000,
+      "move_in": "2026-12-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "normal",
+      "noise": "quiet",
+      "social": "balanced",
+      "guests": "often",
+      "smoking": "smoker",
+      "food": "veg",
+      "pets": "okay",
+      "study": "dont_mind",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo06@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Dev",
+      "dob": "2000-02-05",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Dev5&size=256",
+      "university_id": "bmsce",
+      "course": "BBA",
+      "study_year": 1,
+      "graduation_year": 2028,
+      "bio": "Quiet most days, gym in the mornings.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "banashankari",
+        "jayanagar"
+      ],
+      "near_university": true,
+      "budget_min": 21000,
+      "budget_max": 25000,
+      "move_in": "2027-01-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "normal",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "often",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "dont_mind",
+      "personality": "balance",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo07@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Kavya",
+      "dob": "2007-12-10",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Kavya6&size=256",
+      "university_id": "sju",
+      "course": "BCom",
+      "study_year": 4,
+      "graduation_year": 2027,
+      "bio": "Final year, mostly studying, occasional movie night.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "indiranagar",
+        "koramangala"
+      ],
+      "near_university": false,
+      "budget_min": 20000,
+      "budget_max": 27000,
+      "move_in": "2027-12-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 5,
+      "sleep": "night",
+      "noise": "social",
+      "social": "very_social",
+      "guests": "never",
+      "smoking": "smoker",
+      "food": "no_pref",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "balance",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo08@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Ishaan",
+      "dob": "2005-08-03",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Ishaan7&size=256",
+      "university_id": "mcc",
+      "course": "BCA",
+      "study_year": 1,
+      "graduation_year": 2030,
+      "bio": null,
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "malleshwaram"
+      ],
+      "near_university": false,
+      "budget_min": 20000,
+      "budget_max": 29000,
+      "move_in": "2027-12-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "very_social",
+      "guests": "often",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "dont_mind",
+      "personality": "quiet_space",
+      "deal_breakers": {
+        "smoking": true
+      }
+    }
+  },
+  {
+    "email": "demo09@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Meera",
+      "dob": "2005-02-21",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Meera8&size=256",
+      "university_id": "msrit",
+      "course": "BA Economics",
+      "study_year": 1,
+      "graduation_year": 2027,
+      "bio": "Night owl, coder, keeps the kitchen clean.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "malleshwaram",
+        "hebbal",
+        "hosur_road"
+      ],
+      "near_university": false,
+      "budget_min": 8000,
+      "budget_max": 13000,
+      "move_in": "2027-07-01",
+      "duration_months": null,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 1,
+      "sleep": "night",
+      "noise": "social",
+      "social": "balanced",
+      "guests": "sometimes",
+      "smoking": "smoker",
+      "food": "no_pref",
+      "pets": "no",
+      "study": "dont_mind",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo10@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Kabir",
+      "dob": "2005-09-12",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Kabir9&size=256",
+      "university_id": "apu",
+      "course": "MTech AI",
+      "study_year": 1,
+      "graduation_year": 2030,
+      "bio": "Pretty social and love cooking on weekends.",
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "hosur_road"
+      ],
+      "near_university": true,
+      "budget_min": 16000,
+      "budget_max": 25000,
+      "move_in": "2027-01-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "never",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "dont_mind",
+      "personality": "quiet_space",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo11@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Nandini",
+      "dob": "2001-01-01",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Nandini10&size=256",
+      "university_id": "christ",
+      "course": "BBA",
+      "study_year": 2,
+      "graduation_year": 2030,
+      "bio": null,
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "btm"
+      ],
+      "near_university": true,
+      "budget_min": 17000,
+      "budget_max": 22000,
+      "move_in": "2027-02-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 1,
+      "sleep": "normal",
+      "noise": "quiet",
+      "social": "private",
+      "guests": "often",
+      "smoking": "occasional",
+      "food": "veg",
+      "pets": "no",
+      "study": "quiet",
+      "personality": "hang_out",
+      "deal_breakers": {
+        "pets": true
+      }
+    }
+  },
+  {
+    "email": "demo12@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Karthik",
+      "dob": "2006-10-25",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Karthik11&size=256",
+      "university_id": "jain",
+      "course": "MSc Data Science",
+      "study_year": 1,
+      "graduation_year": 2028,
+      "bio": "Love trekking and dogs.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "btm"
+      ],
+      "near_university": false,
+      "budget_min": 16000,
+      "budget_max": 23000,
+      "move_in": "2027-12-01",
+      "duration_months": null,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 1,
+      "sleep": "normal",
+      "noise": "social",
+      "social": "private",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "vegan",
+      "pets": "okay",
+      "study": "dont_mind",
+      "personality": "quiet_space",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo13@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Priya",
+      "dob": "2007-01-01",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Priya12&size=256",
+      "university_id": "pes",
+      "course": "MBA",
+      "study_year": 3,
+      "graduation_year": 2030,
+      "bio": "Into music, board games and filter coffee.",
+      "university_verified": false,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "hosur_road",
+        "jayanagar"
+      ],
+      "near_university": true,
+      "budget_min": 16000,
+      "budget_max": 20000,
+      "move_in": "2027-01-01",
+      "duration_months": null,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "night",
+      "noise": "quiet",
+      "social": "balanced",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "vegan",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo14@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Rahul",
+      "dob": "2001-09-25",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Rahul13&size=256",
+      "university_id": "rvce",
+      "course": "BTech CSE",
+      "study_year": 2,
+      "graduation_year": 2027,
+      "bio": "Into music, board games and filter coffee.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "rr_nagar",
+        "kengeri"
+      ],
+      "near_university": true,
+      "budget_min": 11000,
+      "budget_max": 20000,
+      "move_in": "2027-01-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "private_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 1,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "very_social",
+      "guests": "often",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo15@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Riya",
+      "dob": "2007-11-14",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Riya14&size=256",
+      "university_id": "iisc",
+      "course": "BSc Psychology",
+      "study_year": 2,
+      "graduation_year": 2029,
+      "bio": "Night owl, coder, keeps the kitchen clean.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "hebbal"
+      ],
+      "near_university": false,
+      "budget_min": 16000,
+      "budget_max": 23000,
+      "move_in": "2027-01-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "night",
+      "noise": "social",
+      "social": "very_social",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "no",
+      "study": "dont_mind",
+      "personality": "hang_out",
+      "deal_breakers": {
+        "smoking": true
+      }
+    }
+  },
+  {
+    "email": "demo16@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Rohan",
+      "dob": "2005-12-05",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Rohan15&size=256",
+      "university_id": "bmsce",
+      "course": "BDes",
+      "study_year": 3,
+      "graduation_year": 2027,
+      "bio": "Love trekking and dogs.",
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "banashankari"
+      ],
+      "near_university": true,
+      "budget_min": 9000,
+      "budget_max": 15000,
+      "move_in": "2027-07-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "night",
+      "noise": "quiet",
+      "social": "private",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "quiet_space",
+      "deal_breakers": {
+        "food": true
+      }
+    }
+  },
+  {
+    "email": "demo17@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Sneha",
+      "dob": "2001-09-17",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Sneha16&size=256",
+      "university_id": "sju",
+      "course": "BTech ECE",
+      "study_year": 4,
+      "graduation_year": 2028,
+      "bio": "Moving from Kochi, looking for chill flatmates.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "koramangala"
+      ],
+      "near_university": false,
+      "budget_min": 12000,
+      "budget_max": 21000,
+      "move_in": "2027-07-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 5,
+      "sleep": "early",
+      "noise": "quiet",
+      "social": "private",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "no_pref",
+      "pets": "love",
+      "study": "quiet",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo18@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Siddharth",
+      "dob": "2007-10-07",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Siddharth17&size=256",
+      "university_id": "mcc",
+      "course": "BCom",
+      "study_year": 1,
+      "graduation_year": 2028,
+      "bio": "Quiet most days, gym in the mornings.",
+      "university_verified": false,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "malleshwaram"
+      ],
+      "near_university": false,
+      "budget_min": 8000,
+      "budget_max": 13000,
+      "move_in": "2027-07-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room",
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "night",
+      "noise": "quiet",
+      "social": "very_social",
+      "guests": "often",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "no",
+      "study": "quiet",
+      "personality": "quiet_space",
+      "deal_breakers": {
+        "smoking": true,
+        "pets": true
+      }
+    }
+  },
+  {
+    "email": "demo19@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Tanvi",
+      "dob": "2001-04-12",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Tanvi18&size=256",
+      "university_id": "msrit",
+      "course": "BA Economics",
+      "study_year": 4,
+      "graduation_year": 2030,
+      "bio": "Quiet most days, gym in the mornings.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "hebbal",
+        "jayanagar"
+      ],
+      "near_university": false,
+      "budget_min": 16000,
+      "budget_max": 25000,
+      "move_in": "2027-06-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "early",
+      "noise": "quiet",
+      "social": "balanced",
+      "guests": "often",
+      "smoking": "non",
+      "food": "no_pref",
+      "pets": "love",
+      "study": "dont_mind",
+      "personality": "hang_out",
+      "deal_breakers": {
+        "smoking": true
+      }
+    }
+  },
+  {
+    "email": "demo20@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Vikram",
+      "dob": "2004-12-16",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Vikram19&size=256",
+      "university_id": "apu",
+      "course": "MTech AI",
+      "study_year": 4,
+      "graduation_year": 2027,
+      "bio": "Pretty social and love cooking on weekends.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "hosur_road",
+        "hsr"
+      ],
+      "near_university": true,
+      "budget_min": 20000,
+      "budget_max": 26000,
+      "move_in": "2027-01-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 5,
+      "sleep": "normal",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "often",
+      "smoking": "non",
+      "food": "vegan",
+      "pets": "love",
+      "study": "quiet",
+      "personality": "balance",
+      "deal_breakers": {
+        "smoking": true
+      }
+    }
+  },
+  {
+    "email": "demo21@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Aisha",
+      "dob": "2006-10-08",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Aisha20&size=256",
+      "university_id": "christ",
+      "course": "BSc Psychology",
+      "study_year": 4,
+      "graduation_year": 2030,
+      "bio": null,
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "btm"
+      ],
+      "near_university": false,
+      "budget_min": 7000,
+      "budget_max": 13000,
+      "move_in": "2027-01-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "normal",
+      "noise": "social",
+      "social": "private",
+      "guests": "never",
+      "smoking": "occasional",
+      "food": "non_veg",
+      "pets": "love",
+      "study": "dont_mind",
+      "personality": "balance",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo22@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Aditya",
+      "dob": "2007-07-27",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Aditya21&size=256",
+      "university_id": "jain",
+      "course": "MBA",
+      "study_year": 1,
+      "graduation_year": 2027,
+      "bio": "Pretty social and love cooking on weekends.",
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "btm",
+        "jayanagar"
+      ],
+      "near_university": true,
+      "budget_min": 22000,
+      "budget_max": 31000,
+      "move_in": "2027-01-01",
+      "duration_months": null,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "night",
+      "noise": "social",
+      "social": "very_social",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "quiet_space",
+      "deal_breakers": {
+        "smoking": true,
+        "food": true
+      }
+    }
+  },
+  {
+    "email": "demo23@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Fatima",
+      "dob": "2007-06-03",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Fatima22&size=256",
+      "university_id": "pes",
+      "course": "BSc Psychology",
+      "study_year": 1,
+      "graduation_year": 2027,
+      "bio": "From Delhi, new to Bengaluru, happy to explore.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "hosur_road",
+        "jayanagar"
+      ],
+      "near_university": true,
+      "budget_min": 11000,
+      "budget_max": 16000,
+      "move_in": "2027-12-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "balanced",
+      "guests": "often",
+      "smoking": "non",
+      "food": "vegan",
+      "pets": "love",
+      "study": "dont_mind",
+      "personality": "balance",
+      "deal_breakers": {
+        "food": true
+      }
+    }
+  },
+  {
+    "email": "demo24@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Farhan",
+      "dob": "2003-11-01",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Farhan23&size=256",
+      "university_id": "rvce",
+      "course": "MSc Data Science",
+      "study_year": 4,
+      "graduation_year": 2030,
+      "bio": "Final year, mostly studying, occasional movie night.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "rr_nagar",
+        "kengeri"
+      ],
+      "near_university": false,
+      "budget_min": 15000,
+      "budget_max": 25000,
+      "move_in": "2027-06-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "normal",
+      "noise": "quiet",
+      "social": "very_social",
+      "guests": "often",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "love",
+      "study": "dont_mind",
+      "personality": "quiet_space",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo25@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Sara",
+      "dob": "2001-06-14",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Sara24&size=256",
+      "university_id": "iisc",
+      "course": "MSc Data Science",
+      "study_year": 3,
+      "graduation_year": 2029,
+      "bio": null,
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "hebbal"
+      ],
+      "near_university": false,
+      "budget_min": 10000,
+      "budget_max": 17000,
+      "move_in": "2027-02-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "early",
+      "noise": "moderate",
+      "social": "balanced",
+      "guests": "often",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "love",
+      "study": "quiet",
+      "personality": "quiet_space",
+      "deal_breakers": {
+        "smoking": true,
+        "food": true
+      }
+    }
+  },
+  {
+    "email": "demo26@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Nikhil",
+      "dob": "2007-05-08",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Nikhil25&size=256",
+      "university_id": "bmsce",
+      "course": "BBA",
+      "study_year": 3,
+      "graduation_year": 2029,
+      "bio": "Into music, board games and filter coffee.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "banashankari",
+        "hosur_road"
+      ],
+      "near_university": true,
+      "budget_min": 11000,
+      "budget_max": 15000,
+      "move_in": "2027-02-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 1,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "very_social",
+      "guests": "never",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "no",
+      "study": "dont_mind",
+      "personality": "hang_out",
+      "deal_breakers": {
+        "smoking": true,
+        "food": true,
+        "pets": true
+      }
+    }
+  },
+  {
+    "email": "demo27@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Neha",
+      "dob": "2000-06-02",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Neha26&size=256",
+      "university_id": "sju",
+      "course": "MBA",
+      "study_year": 2,
+      "graduation_year": 2028,
+      "bio": null,
+      "university_verified": false,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "koramangala",
+        "indiranagar",
+        "marathahalli"
+      ],
+      "near_university": false,
+      "budget_min": 21000,
+      "budget_max": 30000,
+      "move_in": "2027-01-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "early",
+      "noise": "quiet",
+      "social": "balanced",
+      "guests": "never",
+      "smoking": "occasional",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "dont_mind",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo28@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Pranav",
+      "dob": "2005-09-13",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Pranav27&size=256",
+      "university_id": "mcc",
+      "course": "BCom",
+      "study_year": 3,
+      "graduation_year": 2027,
+      "bio": "Pretty social and love cooking on weekends.",
+      "university_verified": false,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "malleshwaram"
+      ],
+      "near_university": true,
+      "budget_min": 18000,
+      "budget_max": 22000,
+      "move_in": "2027-02-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "early",
+      "noise": "social",
+      "social": "balanced",
+      "guests": "never",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "hang_out",
+      "deal_breakers": {
+        "smoking": true
+      }
+    }
+  },
+  {
+    "email": "demo29@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Pooja",
+      "dob": "2007-06-06",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Pooja28&size=256",
+      "university_id": "msrit",
+      "course": "BTech CSE",
+      "study_year": 4,
+      "graduation_year": 2027,
+      "bio": "Moving from Kochi, looking for chill flatmates.",
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "apartment",
+        "flatmates"
+      ],
+      "areas": [
+        "malleshwaram"
+      ],
+      "near_university": true,
+      "budget_min": 12000,
+      "budget_max": 17000,
+      "move_in": "2027-01-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "very_social",
+      "guests": "often",
+      "smoking": "non",
+      "food": "vegan",
+      "pets": "no",
+      "study": "dont_mind",
+      "personality": "quiet_space",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo30@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Rehan",
+      "dob": "2002-03-26",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Rehan29&size=256",
+      "university_id": "apu",
+      "course": "BSc Psychology",
+      "study_year": 2,
+      "graduation_year": 2030,
+      "bio": null,
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "hsr",
+        "hosur_road"
+      ],
+      "near_university": false,
+      "budget_min": 7000,
+      "budget_max": 10000,
+      "move_in": "2027-02-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "very_social",
+      "guests": "never",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "balance",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo31@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Shreya",
+      "dob": "2004-02-19",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Shreya30&size=256",
+      "university_id": "christ",
+      "course": "MTech AI",
+      "study_year": 3,
+      "graduation_year": 2030,
+      "bio": "From Delhi, new to Bengaluru, happy to explore.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "koramangala"
+      ],
+      "near_university": true,
+      "budget_min": 11000,
+      "budget_max": 15000,
+      "move_in": "2027-01-01",
+      "duration_months": null,
+      "accommodation_types": [
+        "pg"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "normal",
+      "noise": "social",
+      "social": "very_social",
+      "guests": "never",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "quiet_space",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo32@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Sameer",
+      "dob": "2002-10-19",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Sameer31&size=256",
+      "university_id": "jain",
+      "course": "MBA",
+      "study_year": 4,
+      "graduation_year": 2030,
+      "bio": "From Delhi, new to Bengaluru, happy to explore.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "btm",
+        "hebbal"
+      ],
+      "near_university": true,
+      "budget_min": 16000,
+      "budget_max": 24000,
+      "move_in": "2027-01-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "night",
+      "noise": "quiet",
+      "social": "balanced",
+      "guests": "often",
+      "smoking": "non",
+      "food": "no_pref",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "balance",
+      "deal_breakers": {
+        "smoking": true
+      }
+    }
+  },
+  {
+    "email": "demo33@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Lakshmi",
+      "dob": "2005-10-26",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Lakshmi32&size=256",
+      "university_id": "pes",
+      "course": "BSc Psychology",
+      "study_year": 3,
+      "graduation_year": 2028,
+      "bio": "From Delhi, new to Bengaluru, happy to explore.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "hosur_road",
+        "jayanagar",
+        "hebbal"
+      ],
+      "near_university": false,
+      "budget_min": 14000,
+      "budget_max": 19000,
+      "move_in": "2027-07-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "same"
+    },
+    "lifestyle": {
+      "cleanliness": 4,
+      "sleep": "normal",
+      "noise": "moderate",
+      "social": "balanced",
+      "guests": "often",
+      "smoking": "smoker",
+      "food": "no_pref",
+      "pets": "no",
+      "study": "quiet",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo34@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Tejas",
+      "dob": "2005-09-07",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Tejas33&size=256",
+      "university_id": "rvce",
+      "course": "BSc Psychology",
+      "study_year": 1,
+      "graduation_year": 2030,
+      "bio": null,
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "kengeri",
+        "rr_nagar"
+      ],
+      "near_university": true,
+      "budget_min": 8000,
+      "budget_max": 12000,
+      "move_in": "2027-12-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "normal",
+      "noise": "social",
+      "social": "private",
+      "guests": "often",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "balance",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo35@homie.test",
+    "auto_like_back": true,
+    "profile": {
+      "first_name": "Divya",
+      "dob": "2005-04-05",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Divya34&size=256",
+      "university_id": "iisc",
+      "course": "BDes",
+      "study_year": 2,
+      "graduation_year": 2029,
+      "bio": "Into music, board games and filter coffee.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "hebbal",
+        "yelahanka"
+      ],
+      "near_university": false,
+      "budget_min": 10000,
+      "budget_max": 15000,
+      "move_in": "2027-12-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "normal",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "okay",
+      "study": "quiet",
+      "personality": "hang_out",
+      "deal_breakers": {
+        "food": true
+      }
+    }
+  },
+  {
+    "email": "demo36@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Varun",
+      "dob": "2005-02-19",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Varun35&size=256",
+      "university_id": "bmsce",
+      "course": "BTech ECE",
+      "study_year": 3,
+      "graduation_year": 2027,
+      "bio": "Into music, board games and filter coffee.",
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "banashankari"
+      ],
+      "near_university": false,
+      "budget_min": 17000,
+      "budget_max": 22000,
+      "move_in": "2027-02-01",
+      "duration_months": 12,
+      "accommodation_types": [
+        "private_room"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 3,
+      "sleep": "night",
+      "noise": "social",
+      "social": "private",
+      "guests": "often",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "love",
+      "study": "normal",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo37@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Zoya",
+      "dob": "2003-12-08",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Zoya36&size=256",
+      "university_id": "sju",
+      "course": "BCA",
+      "study_year": 2,
+      "graduation_year": 2027,
+      "bio": "Final year, mostly studying, occasional movie night.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "indiranagar",
+        "btm"
+      ],
+      "near_university": false,
+      "budget_min": 12000,
+      "budget_max": 19000,
+      "move_in": "2027-07-01",
+      "duration_months": 6,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "very_social",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "okay",
+      "study": "quiet",
+      "personality": "hang_out",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo38@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Yash",
+      "dob": "2002-02-11",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Yash37&size=256",
+      "university_id": "mcc",
+      "course": "BSc Psychology",
+      "study_year": 4,
+      "graduation_year": 2028,
+      "bio": "Pretty social and love cooking on weekends.",
+      "university_verified": true,
+      "identity_verified": true
+    },
+    "preferences": {
+      "looking_for": [
+        "room"
+      ],
+      "areas": [
+        "malleshwaram",
+        "btm"
+      ],
+      "near_university": true,
+      "budget_min": 14000,
+      "budget_max": 21000,
+      "move_in": "2027-01-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 2,
+      "sleep": "night",
+      "noise": "moderate",
+      "social": "private",
+      "guests": "sometimes",
+      "smoking": "non",
+      "food": "veg",
+      "pets": "okay",
+      "study": "quiet",
+      "personality": "quiet_space",
+      "deal_breakers": {
+        "smoking": true
+      }
+    }
+  },
+  {
+    "email": "demo39@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Ritika",
+      "dob": "2002-07-02",
+      "gender": "female",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Ritika38&size=256",
+      "university_id": "msrit",
+      "course": "BSc Psychology",
+      "study_year": 1,
+      "graduation_year": 2028,
+      "bio": "Pretty social and love cooking on weekends.",
+      "university_verified": false,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "flatmates"
+      ],
+      "areas": [
+        "hebbal",
+        "malleshwaram",
+        "hsr"
+      ],
+      "near_university": true,
+      "budget_min": 19000,
+      "budget_max": 24000,
+      "move_in": "2027-02-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "private_room",
+        "2bhk",
+        "3bhk"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 5,
+      "sleep": "normal",
+      "noise": "quiet",
+      "social": "very_social",
+      "guests": "often",
+      "smoking": "occasional",
+      "food": "non_veg",
+      "pets": "okay",
+      "study": "normal",
+      "personality": "quiet_space",
+      "deal_breakers": {}
+    }
+  },
+  {
+    "email": "demo40@homie.test",
+    "auto_like_back": false,
+    "profile": {
+      "first_name": "Joel",
+      "dob": "2004-07-26",
+      "gender": "male",
+      "photo_url": "https://api.dicebear.com/9.x/notionists/png?seed=Joel39&size=256",
+      "university_id": "apu",
+      "course": "BTech ECE",
+      "study_year": 2,
+      "graduation_year": 2030,
+      "bio": "Quiet most days, gym in the mornings.",
+      "university_verified": true,
+      "identity_verified": false
+    },
+    "preferences": {
+      "looking_for": [
+        "room",
+        "flatmates"
+      ],
+      "areas": [
+        "hsr",
+        "hosur_road"
+      ],
+      "near_university": true,
+      "budget_min": 12000,
+      "budget_max": 18000,
+      "move_in": "2027-07-01",
+      "duration_months": 9,
+      "accommodation_types": [
+        "shared_room",
+        "pg"
+      ],
+      "flatmate_gender": "any"
+    },
+    "lifestyle": {
+      "cleanliness": 5,
+      "sleep": "normal",
+      "noise": "moderate",
+      "social": "balanced",
+      "guests": "never",
+      "smoking": "non",
+      "food": "non_veg",
+      "pets": "no",
+      "study": "quiet",
+      "personality": "quiet_space",
+      "deal_breakers": {
+        "smoking": true,
+        "pets": true
+      }
+    }
+  }
+]
