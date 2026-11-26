@@ -3,13 +3,11 @@ import { Text, useWindowDimensions, View } from 'react-native';
 
 import { formatINR } from '@/lib/format';
 import { useOnboardingDraft } from '@/onboarding/draft';
+import { BUDGET_MAX, BUDGET_MIN, BUDGET_STEP } from '@/onboarding/constants';
 import { budgetSchema } from '@/onboarding/schemas';
 import { StepScaffold } from '@/onboarding/StepScaffold';
 import { tokens } from '@/theme/tokens';
 
-export const BUDGET_MIN = 5000;
-export const BUDGET_MAX = 100000;
-export const BUDGET_STEP = 500;
 
 export default function Budget() {
   const { draft, set } = useOnboardingDraft();

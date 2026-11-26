@@ -2,12 +2,9 @@ import type { AccommodationType } from '@matching/types';
 
 import { Chip, ChipRow } from '@/components/ui';
 import { useOnboardingDraft } from '@/onboarding/draft';
+import { ACCOMMODATION_LABELS } from '@/onboarding/constants';
 import { StepScaffold } from '@/onboarding/StepScaffold';
 
-export const ACCOMMODATION_LABELS: Record<AccommodationType, string> = {
-  private_room: 'Private room', shared_room: 'Shared room', studio: 'Studio', '1bhk': '1 BHK', '2bhk': '2 BHK',
-  '3bhk': '3 BHK', '4bhk_plus': '4+ BHK', pg: 'PG / co-living',
-};
 
 export default function Accommodation() {
   const { draft, set } = useOnboardingDraft();
