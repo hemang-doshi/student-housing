@@ -1,4 +1,4 @@
-// Idempotent seed for the hosted dev project (service role). Usage: deno run -A scripts/seed.ts
+// Idempotent seed for the hosted dev project (service role). Usage: deno run -A scripts/seed.ts [--reset-test-passwords]
 import { createClient } from 'npm:@supabase/supabase-js@2';
 import { env } from './_env.ts';
 
@@ -23,7 +23,9 @@ async function ensureUser(email: string, password?: string): Promise<string> {
     if (error) throw error;
     const hit = data.users.find((u) => u.email === email);
     if (hit) {
-      if (password) await db.auth.admin.updateUserById(hit.id, { password });
+      // Changing a password revokes every session of that user (phones get "unauthorized" from functions),
+      // so existing accounts keep theirs unless explicitly asked.
+      if (password && Deno.args.includes('--reset-test-passwords')) await db.auth.admin.updateUserById(hit.id, { password });
       return hit.id;
     }
     if (data.users.length < 1000) break;
@@ -38,13 +40,13 @@ async function ensureUser(email: string, password?: string): Promise<string> {
 
 const universities = (await read('universities.json')).map((u: { id: string; name: string; emailDomains: string[]; nearAreas: string[] }) =>
   ({ id: u.id, name: u.name, city: 'bengaluru', country: 'IN', email_domains: u.emailDomains, near_areas: u.nearAreas }));
-const areas = (await read('areas.json')).map((a: { id: string; name: string; neighbors: string[] }) =>
-  ({ id: a.id, name: a.name, city: 'bengaluru', country: 'IN', neighbors: a.neighbors }));
+const areas = (await read('areas.json')).map((a: { id: string; name: string; lat: number; lng: number; neighbors: string[]; photo_url?: string; photo_credit?: unknown }) =>
+  ({ id: a.id, name: a.name, city: 'bengaluru', country: 'IN', lat: a.lat, lng: a.lng, neighbors: a.neighbors, photo_url: a.photo_url ?? null, photo_credit: a.photo_credit ?? null }));
 
 const totals: Record<string, number> = {};
 totals.universities = await upsertCounting('universities', universities, 'id');
 totals.areas = await upsertCounting('areas', areas, 'id');
-totals.properties = await upsertCounting('properties', await read('properties.json'), 'id');
+// Homes are real and come from the ingestion pipeline (scripts/ingest), not from this seed.
 
 const demo = await read('demo-profiles.json');
 for (const d of demo) {

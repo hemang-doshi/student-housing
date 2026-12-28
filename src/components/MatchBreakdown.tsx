@@ -34,9 +34,9 @@ export function MatchBreakdown({ categories, reasons, warnings, summary }: {
 
 const styles = StyleSheet.create({
   summary: { fontSize: tokens.font.body, color: tokens.colors.text, fontStyle: 'italic', lineHeight: 22 },
-  row: { fontSize: tokens.font.small, color: tokens.colors.text, fontWeight: '600', marginBottom: 4 },
+  row: { fontSize: tokens.font.small, color: tokens.colors.text, fontFamily: tokens.fonts.bodySemibold, marginBottom: 4 },
   track: { height: 6, borderRadius: 3, backgroundColor: tokens.colors.border },
   bar: { height: 6, borderRadius: 3 },
-  reason: { color: tokens.colors.success, fontWeight: '600' },
-  warning: { color: tokens.colors.warning, fontWeight: '600' },
+  reason: { color: tokens.colors.success, fontFamily: tokens.fonts.bodySemibold },
+  warning: { color: tokens.colors.warning, fontFamily: tokens.fonts.bodySemibold },
 });

@@ -22,6 +22,6 @@ export function BadgeList({ badges }: { badges: Badges }) {
 
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
-  badge: { backgroundColor: '#E7F6EE', borderRadius: tokens.radii.pill, paddingHorizontal: 10, paddingVertical: 4 },
-  text: { color: tokens.colors.success, fontSize: tokens.font.small, fontWeight: '700' },
+  badge: { backgroundColor: tokens.colors.successSoft, borderRadius: tokens.radii.pill, paddingHorizontal: 10, paddingVertical: 4 },
+  text: { color: tokens.colors.success, fontSize: tokens.font.small, fontFamily: tokens.fonts.bodyBold },
 });

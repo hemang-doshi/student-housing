@@ -2,10 +2,10 @@ import { useQueryClient } from '@tanstack/react-query';
 import { Image } from 'expo-image';
 import { type Href, useRouter } from 'expo-router';
 import { useState } from 'react';
-import { ActivityIndicator, Alert, StyleSheet, Text, View } from 'react-native';
+import { Alert, StyleSheet, Text, View } from 'react-native';
 
 import { BadgeList } from '@/components/Badge';
-import { Body, Button, ErrorText, Screen } from '@/components/ui';
+import { Body, Button, DetailSkeleton, ErrorText, Screen } from '@/components/ui';
 import { useMyProfile } from '@/hooks/useMyProfile';
 import { lifestyleChips } from '@/lib/chips';
 import { api } from '@/lib/api';
@@ -28,7 +28,7 @@ export default function Profile() {
   const q = useMyProfile();
   const [error, setError] = useState<string | null>(null);
 
-  if (q.isLoading || !q.data) return <Screen><ActivityIndicator color={tokens.colors.primary} /></Screen>;
+  if (q.isLoading || !q.data) return <DetailSkeleton round />;
   const { profile: p, prefs, lifestyle } = q.data;
   const badges = { university: p.university_verified, identity: p.identity_verified, phone: p.phone_verified };
 
@@ -75,9 +75,9 @@ export default function Profile() {
 }
 
 const styles = StyleSheet.create({
-  avatar: { width: 112, height: 112, borderRadius: 56, backgroundColor: '#EFEDFF' },
-  name: { fontSize: 24, fontWeight: '800', color: tokens.colors.text },
+  avatar: { width: 112, height: 112, borderRadius: 56, backgroundColor: tokens.colors.primarySoft },
+  name: { fontSize: 24, fontFamily: tokens.fonts.display, color: tokens.colors.text },
   muted: { color: tokens.colors.muted },
   card: { backgroundColor: tokens.colors.surface, borderRadius: tokens.radii.md, padding: tokens.spacing.lg, gap: 4, borderWidth: 1, borderColor: tokens.colors.border },
-  h: { fontWeight: '800', color: tokens.colors.text },
+  h: { fontFamily: tokens.fonts.display, color: tokens.colors.text },
 });

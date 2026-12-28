@@ -22,9 +22,17 @@ export interface PublicProperty {
   areaId: string; lat: number | null; lng: number | null; rent: number; deposit: number | null; bedrooms: number; bathrooms: number;
   furnished: boolean; amenities: string[]; houseRules: { smoking: boolean; pets: boolean; guests: boolean };
   availableFrom: string; minLeaseMonths: number | null; photos: string[]; verified: boolean;
+  source: string; sourceAttribution: string | null; address: string | null; operator: string | null; ownerType: string;
+  genderPolicy: 'any' | 'women' | 'men'; food: 'none' | 'veg' | 'non_veg' | 'both' | null; mealsPerDay: number | null;
+  curfew: string | null; depositMonths: number | null; lockInMonths: number | null; noticeDays: number | null;
+  electricity: 'included' | 'separate' | null; maintenance: number | null; brokerage: number | null;
+  rentIsEstimate: boolean; detailsUnconfirmed: boolean; availabilityConfirmedAt: string | null;
+  units: PublicUnit[];
 }
 
-export interface MatchPeopleRequest { propertyId?: string; personId?: string }
+export interface PublicUnit { kind: 'single' | 'double' | 'triple' | 'quad' | 'dorm' | 'room' | 'whole'; ac: boolean; rent: number; deposit: number | null }
+
+export interface MatchPeopleRequest { propertyId?: string; personId?: string; includePassed?: boolean }
 export interface MatchPeopleResponse { results: Array<{ person: PublicPerson; match: CompatiblePeopleMatch }>; count: number }
 
 export interface HomeFilters { areaIds?: string[]; maxRent?: number; types?: AccommodationType[] }

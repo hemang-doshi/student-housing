@@ -28,7 +28,7 @@ export function useMessages(conversationId: string) {
   const qc = useQueryClient();
   const me = session?.user.id;
   const key = ['messages', conversationId];
-  const [isClosed, setClosed] = useState(false);
+  const [sendFailedClosed, setClosed] = useState(false);
 
   const q = useQuery({
     queryKey: key,
@@ -45,13 +45,18 @@ export function useMessages(conversationId: string) {
     refetchInterval: 15_000,
     queryFn: async () => conversationState(await supabase.from('conversations').select('id').eq('id', conversationId).maybeSingle()),
   });
-  useEffect(() => { if (conv.data === 'closed') setClosed(true); }, [conv.data]);
+  const isClosed = sendFailedClosed || conv.data === 'closed';
 
   useEffect(() => {
     const ch = supabase
       .channel(`messages-${conversationId}`)
       .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'messages', filter: `conversation_id=eq.${conversationId}` },
         (p) => qc.setQueryData<Message[]>(key, (old) => mergeMessages(old ?? [], [p.new as Message])))
+      // 'SUBSCRIBED' arrives before the change stream is attached. When it really is, refetch once so a message
+      // sent in that gap isn't missed (found by scripts/e2e.ts).
+      .on('system', {}, (p: { extension?: string; status?: string }) => {
+        if (p.extension === 'postgres_changes' && p.status === 'ok') qc.invalidateQueries({ queryKey: key });
+      })
       .subscribe();
     return () => { supabase.removeChannel(ch); };
     // eslint-disable-next-line react-hooks/exhaustive-deps

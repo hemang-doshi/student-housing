@@ -57,6 +57,8 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     if (status) setProfile(status); else setProfileError(true);
   }, []);
 
+  // load() clears the previous user's profile before fetching the new one; that reset is the point of this effect.
+  // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { load(userId); }, [userId, load]);
 
   const refreshProfile = useCallback(async () => {

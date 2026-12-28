@@ -1,0 +1,10 @@
+{
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "areas": "deno run -A areas.ts",
+    "osm": "deno run -A osm.ts",
+    "photos": "deno run -A --allow-scripts=npm:sharp area-photos.ts",
+    "process": "deno run -A process.ts",
+    "test": "deno test normalize_test.ts"
+  }
+}

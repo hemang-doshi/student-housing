@@ -77,6 +77,8 @@ export interface MatchProperty {
   /** ISO YYYY-MM-DD */
   availableFrom: string;
   houseRules: { smoking: boolean; pets: boolean; guests: boolean };
+  /** Women-only / men-only PGs and hostels. Missing = open to all. */
+  genderPolicy?: 'any' | 'women' | 'men';
 }
 
 export type HomeCategory = 'budget' | 'location' | 'moveIn' | 'roomType' | 'houseRules';
@@ -89,4 +91,4 @@ export type CompatibleHomeMatch = {
   warnings: string[];
   algorithmVersion: 'homes-v1';
 };
-export type HomeMatch = CompatibleHomeMatch | { compatible: false; blockedBy: 'budget' | 'location' | 'moveIn' };
+export type HomeMatch = CompatibleHomeMatch | { compatible: false; blockedBy: 'budget' | 'location' | 'moveIn' | 'gender' };

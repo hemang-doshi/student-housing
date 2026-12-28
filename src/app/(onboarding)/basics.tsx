@@ -53,5 +53,5 @@ export default function Basics() {
 const styles = StyleSheet.create({
   photo: { alignSelf: 'center', width: 112, height: 112, borderRadius: 56, backgroundColor: tokens.colors.border, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
   photoImg: { width: 112, height: 112 },
-  photoText: { color: tokens.colors.muted, fontWeight: '600' },
+  photoText: { color: tokens.colors.muted, fontFamily: tokens.fonts.bodySemibold },
 });

@@ -72,8 +72,8 @@ export default function VerifyUniversity() {
       ) : (
         <>
           {devCode ? (
-            <View style={{ backgroundColor: '#FFF4D6', borderRadius: tokens.radii.md, padding: tokens.spacing.md }}>
-              <Text style={{ color: tokens.colors.warning, fontWeight: '700' }}>Dev mode — no email is sent yet. Your code: {devCode}</Text>
+            <View style={{ backgroundColor: tokens.colors.warningSoft, borderRadius: tokens.radii.md, padding: tokens.spacing.md }}>
+              <Text style={{ color: tokens.colors.warning, fontFamily: tokens.fonts.bodyBold }}>Dev mode — no email is sent yet. Your code: {devCode}</Text>
             </View>
           ) : null}
           <Field label="Code" value={code} onChangeText={(t) => setCode(t.replace(/\D/g, '').slice(0, 6))} keyboardType="number-pad" />

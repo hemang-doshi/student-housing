@@ -28,5 +28,5 @@ export default function PersonalityStep() {
 const styles = StyleSheet.create({
   card: { padding: tokens.spacing.xl, borderRadius: tokens.radii.lg, borderWidth: 1, borderColor: tokens.colors.border, backgroundColor: tokens.colors.surface },
   selected: { borderColor: tokens.colors.primary, borderWidth: 2 },
-  text: { fontSize: 18, fontWeight: '600', color: tokens.colors.text },
+  text: { fontSize: 18, fontFamily: tokens.fonts.bodySemibold, color: tokens.colors.text },
 });

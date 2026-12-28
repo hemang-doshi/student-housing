@@ -57,3 +57,13 @@ Deno.test('weights, overall and version', () => {
     { budget: 35, location: 25, moveIn: 20, roomType: 15, houseRules: 5 });
   assert(m.reasons.includes('Within your budget'));
 });
+
+Deno.test('women-only and men-only listings are hard-filtered by the viewer\'s gender', () => {
+  const pg = { ...flat, listingKind: 'pg_bed' as const, propertyType: 'pg' as const, bedrooms: 1, rent: 12000 };
+  const woman = { ...sarah, gender: 'female' as const }, man = { ...sarah, gender: 'male' as const };
+  assertEquals(scoreProperty(man, { ...pg, genderPolicy: 'women' }, nb), { compatible: false, blockedBy: 'gender' });
+  assertEquals(scoreProperty(woman, { ...pg, genderPolicy: 'women' }, nb).compatible, true);
+  assertEquals(scoreProperty(woman, { ...pg, genderPolicy: 'men' }, nb), { compatible: false, blockedBy: 'gender' });
+  assertEquals(scoreProperty(man, { ...pg, genderPolicy: 'any' }, nb).compatible, true);
+  assertEquals(scoreProperty(man, pg, nb).compatible, true); // no policy recorded = open to all
+});

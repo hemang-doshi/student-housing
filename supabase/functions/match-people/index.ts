@@ -14,7 +14,7 @@ Deno.serve(async (req) => {
     const property = body.propertyId ? (await loadProperties(db, [body.propertyId]))[0] : undefined;
     const people = body.personId ? ctx.people.filter((p) => p.id === body.personId) : ctx.people;
     const res = rankPeopleForViewer(ctx.viewer, people, {
-      ...ctx, property, includeSwiped: Boolean(body.personId), minScore: body.personId ? 0 : undefined,
+      ...ctx, property, includeSwiped: Boolean(body.personId), includePassed: Boolean(body.includePassed), minScore: body.personId ? 0 : undefined,
     });
     await db.from('events').insert({
       user_id: auth.userId, type: 'match_results_served', target_id: body.propertyId ?? body.personId ?? null,

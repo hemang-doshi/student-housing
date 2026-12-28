@@ -1,16 +1,516 @@
 [
-  { "id": "koramangala", "name": "Koramangala", "lat": 12.9352, "lng": 77.6245, "neighbors": ["hsr", "btm", "indiranagar", "jayanagar"] },
-  { "id": "hsr", "name": "HSR Layout", "lat": 12.9116, "lng": 77.6474, "neighbors": ["koramangala", "btm", "hosur_road", "marathahalli"] },
-  { "id": "btm", "name": "BTM Layout", "lat": 12.9166, "lng": 77.6101, "neighbors": ["koramangala", "hsr", "jayanagar", "banashankari", "hosur_road"] },
-  { "id": "indiranagar", "name": "Indiranagar", "lat": 12.9784, "lng": 77.6408, "neighbors": ["koramangala", "marathahalli"] },
-  { "id": "jayanagar", "name": "Jayanagar", "lat": 12.9308, "lng": 77.5838, "neighbors": ["koramangala", "btm", "banashankari"] },
-  { "id": "banashankari", "name": "Banashankari", "lat": 12.9255, "lng": 77.5468, "neighbors": ["jayanagar", "btm", "rr_nagar"] },
-  { "id": "hosur_road", "name": "Hosur Road / Electronic City", "lat": 12.8452, "lng": 77.6602, "neighbors": ["hsr", "btm"] },
-  { "id": "kengeri", "name": "Kengeri", "lat": 12.9077, "lng": 77.4851, "neighbors": ["rr_nagar"] },
-  { "id": "rr_nagar", "name": "Rajarajeshwari Nagar", "lat": 12.9274, "lng": 77.5155, "neighbors": ["kengeri", "banashankari"] },
-  { "id": "hebbal", "name": "Hebbal", "lat": 13.0358, "lng": 77.597, "neighbors": ["yelahanka", "malleshwaram"] },
-  { "id": "yelahanka", "name": "Yelahanka", "lat": 13.1007, "lng": 77.5963, "neighbors": ["hebbal"] },
-  { "id": "whitefield", "name": "Whitefield", "lat": 12.9698, "lng": 77.75, "neighbors": ["marathahalli"] },
-  { "id": "marathahalli", "name": "Marathahalli", "lat": 12.9591, "lng": 77.6974, "neighbors": ["whitefield", "indiranagar", "hsr"] },
-  { "id": "malleshwaram", "name": "Malleshwaram", "lat": 13.0035, "lng": 77.571, "neighbors": ["hebbal"] }
+ {
+  "id": "koramangala",
+  "name": "Koramangala",
+  "lat": 12.9352,
+  "lng": 77.6245,
+  "neighbors": [
+   "hsr",
+   "btm",
+   "indiranagar",
+   "jayanagar"
+  ],
+  "tier": "prime",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/koramangala.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Satyans",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nous_Infosystems_HSR_Annex2_Building.jpg"
+  }
+ },
+ {
+  "id": "hsr",
+  "name": "HSR Layout",
+  "lat": 12.9116,
+  "lng": 77.6474,
+  "neighbors": [
+   "koramangala",
+   "btm",
+   "hosur_road",
+   "marathahalli",
+   "bellandur"
+  ],
+  "tier": "prime",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/hsr.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Christian Lederer",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:1st_Sector,_HSR_Layout,_Bengaluru,_Karnataka,_India_-_panoramio.jpg"
+  }
+ },
+ {
+  "id": "btm",
+  "name": "BTM Layout",
+  "lat": 12.9166,
+  "lng": 77.6101,
+  "neighbors": [
+   "koramangala",
+   "hsr",
+   "jayanagar",
+   "banashankari",
+   "hosur_road",
+   "jp_nagar"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "indiranagar",
+  "name": "Indiranagar",
+  "lat": 12.9784,
+  "lng": 77.6408,
+  "neighbors": [
+   "koramangala",
+   "marathahalli",
+   "shivajinagar"
+  ],
+  "tier": "prime",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/indiranagar.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Indiranagar Seller",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shop_on_the_Indiranagr_High_Street.JPG"
+  }
+ },
+ {
+  "id": "jayanagar",
+  "name": "Jayanagar",
+  "lat": 12.9308,
+  "lng": 77.5838,
+  "neighbors": [
+   "koramangala",
+   "btm",
+   "banashankari",
+   "jp_nagar",
+   "chamarajapete"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/jayanagar.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "LittleT889",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jayanagar,_Bangalore.jpg"
+  }
+ },
+ {
+  "id": "banashankari",
+  "name": "Banashankari",
+  "lat": 12.9255,
+  "lng": 77.5468,
+  "neighbors": [
+   "jayanagar",
+   "btm",
+   "rr_nagar",
+   "uttarahalli",
+   "chamarajapete",
+   "jp_nagar"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/banashankari.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Banashankari_circle,_Bangalore_(2024)_01.jpg"
+  }
+ },
+ {
+  "id": "hosur_road",
+  "name": "Hosur Road / Electronic City",
+  "lat": 12.8452,
+  "lng": 77.6602,
+  "neighbors": [
+   "hsr",
+   "btm",
+   "huskur"
+  ],
+  "tier": "budget",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/hosur_road.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Rsrikanth05",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BETL-BMIC-Hosur-_Road-Junction.jpg"
+  }
+ },
+ {
+  "id": "kengeri",
+  "name": "Kengeri",
+  "lat": 12.9077,
+  "lng": 77.4851,
+  "neighbors": [
+   "rr_nagar",
+   "uttarahalli"
+  ],
+  "tier": "budget",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/kengeri.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Dee03",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kengal_Hanumathaiah_Transport_Junction,_Kengeri,_Bangalore.jpg"
+  }
+ },
+ {
+  "id": "rr_nagar",
+  "name": "Rajarajeshwari Nagar",
+  "lat": 12.9274,
+  "lng": 77.5155,
+  "neighbors": [
+   "kengeri",
+   "banashankari",
+   "uttarahalli",
+   "nagarabhavi"
+  ],
+  "tier": "budget",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/rr_nagar.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Dwarakanagar,_Channasandra,_RR_Nagar,_Bangalore_(2024)_03.jpg"
+  }
+ },
+ {
+  "id": "hebbal",
+  "name": "Hebbal",
+  "lat": 13.0358,
+  "lng": 77.597,
+  "neighbors": [
+   "yelahanka",
+   "malleshwaram",
+   "nagavara",
+   "rmv_2nd_stage",
+   "sahakar_nagar",
+   "arkavathy_layout",
+   "yeshwanthpur"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/hebbal.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "V Malik",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hebbal_Lake.jpg"
+  }
+ },
+ {
+  "id": "yelahanka",
+  "name": "Yelahanka",
+  "lat": 13.1007,
+  "lng": 77.5963,
+  "neighbors": [
+   "hebbal",
+   "sahakar_nagar",
+   "arkavathy_layout"
+  ],
+  "tier": "budget",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/yelahanka.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Bhonsley",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:YelahankaNewTown.jpg"
+  }
+ },
+ {
+  "id": "whitefield",
+  "name": "Whitefield",
+  "lat": 12.9698,
+  "lng": 77.75,
+  "neighbors": [
+   "marathahalli",
+   "hoodi"
+  ],
+  "tier": "budget",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/whitefield.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Santosh4118",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Whitefield_railway_station.jpg"
+  }
+ },
+ {
+  "id": "marathahalli",
+  "name": "Marathahalli",
+  "lat": 12.9591,
+  "lng": 77.6974,
+  "neighbors": [
+   "whitefield",
+   "indiranagar",
+   "hsr",
+   "panathur",
+   "bellandur",
+   "hoodi"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/marathahalli.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Rameshng",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marathahalli_ring_road_side_view_8144.JPG"
+  }
+ },
+ {
+  "id": "malleshwaram",
+  "name": "Malleshwaram",
+  "lat": 13.0035,
+  "lng": 77.571,
+  "neighbors": [
+   "hebbal",
+   "yeshwanthpur",
+   "rmv_2nd_stage",
+   "shivajinagar"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/malleshwaram.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_114.jpg"
+  }
+ },
+ {
+  "id": "chamarajapete",
+  "name": "Chamarajapete",
+  "lat": 12.9584184,
+  "lng": 77.5629161,
+  "neighbors": [
+   "jayanagar",
+   "banashankari"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "yeshwanthpur",
+  "name": "Yeshwanthpur",
+  "lat": 13.0221838,
+  "lng": 77.5530824,
+  "neighbors": [
+   "rmv_2nd_stage",
+   "malleshwaram",
+   "hebbal"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/yeshwanthpur.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Arjuna Rao Chavala",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yeshwantapur_Metro-Platform_View1.jpg"
+  }
+ },
+ {
+  "id": "bellandur",
+  "name": "Bellandur",
+  "lat": 12.9292114,
+  "lng": 77.6770417,
+  "neighbors": [
+   "doddakannalli",
+   "panathur",
+   "hsr",
+   "marathahalli"
+  ],
+  "tier": "prime",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/bellandur.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Amol.Gaitonde",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Outer_ring_road_area_shot_from_Ilife_Apartments_Top_Floor.jpg"
+  }
+ },
+ {
+  "id": "rmv_2nd_stage",
+  "name": "RMV 2nd Stage",
+  "lat": 13.0360109,
+  "lng": 77.5695288,
+  "neighbors": [
+   "yeshwanthpur",
+   "hebbal",
+   "sahakar_nagar",
+   "malleshwaram"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "sahakar_nagar",
+  "name": "Sahakar Nagar",
+  "lat": 13.0629067,
+  "lng": 77.5858824,
+  "neighbors": [
+   "hebbal",
+   "rmv_2nd_stage",
+   "arkavathy_layout",
+   "yelahanka",
+   "nagavara"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "arkavathy_layout",
+  "name": "Arkavathy Layout",
+  "lat": 13.067129,
+  "lng": 77.621897,
+  "neighbors": [
+   "nagavara",
+   "sahakar_nagar",
+   "hebbal",
+   "yelahanka"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "uttarahalli",
+  "name": "Uttarahalli",
+  "lat": 12.9055682,
+  "lng": 77.5455438,
+  "neighbors": [
+   "banashankari",
+   "rr_nagar",
+   "jp_nagar"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "huskur",
+  "name": "Huskur",
+  "lat": 12.8607674,
+  "lng": 77.7071019,
+  "neighbors": [
+   "hosur_road",
+   "doddakannalli"
+  ],
+  "tier": "budget"
+ },
+ {
+  "id": "nagarabhavi",
+  "name": "Nagarabhavi",
+  "lat": 12.9664182,
+  "lng": 77.5130777,
+  "neighbors": [
+   "rr_nagar",
+   "chamarajapete"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "hoodi",
+  "name": "Hoodi",
+  "lat": 12.9919033,
+  "lng": 77.7162015,
+  "neighbors": [
+   "marathahalli",
+   "whitefield"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "panathur",
+  "name": "Panathur",
+  "lat": 12.9351457,
+  "lng": 77.7047541,
+  "neighbors": [
+   "marathahalli",
+   "bellandur",
+   "doddakannalli"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "hunasamaranahalli",
+  "name": "Hunasamaranahalli (Airport Rd)",
+  "lat": 13.1440103,
+  "lng": 77.6191241,
+  "neighbors": [
+   "yelahanka",
+   "arkavathy_layout"
+  ],
+  "tier": "budget"
+ },
+ {
+  "id": "doddakannalli",
+  "name": "Doddakannalli",
+  "lat": 12.9082413,
+  "lng": 77.6948847,
+  "neighbors": [
+   "bellandur",
+   "panathur"
+  ],
+  "tier": "mid"
+ },
+ {
+  "id": "chikka_banavara",
+  "name": "Chikka Banavara",
+  "lat": 13.0803772,
+  "lng": 77.5018935,
+  "neighbors": [
+   "yeshwanthpur",
+   "rmv_2nd_stage"
+  ],
+  "tier": "budget"
+ },
+ {
+  "id": "nagavara",
+  "name": "Nagavara",
+  "lat": 13.0374647,
+  "lng": 77.623602,
+  "neighbors": [
+   "hebbal",
+   "arkavathy_layout",
+   "sahakar_nagar"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/nagavara.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "leighklotz",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nagavara_Lake.jpg"
+  }
+ },
+ {
+  "id": "jp_nagar",
+  "name": "JP Nagar",
+  "lat": 12.9063,
+  "lng": 77.5857,
+  "neighbors": [
+   "jayanagar",
+   "btm",
+   "uttarahalli",
+   "banashankari"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/jp_nagar.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "SlowPhoton",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Puttenahalli_Lake,_JP_Nagar,_Bangalore.jpg"
+  }
+ },
+ {
+  "id": "shivajinagar",
+  "name": "Shivajinagar / MG Road",
+  "lat": 12.9857,
+  "lng": 77.6057,
+  "neighbors": [
+   "indiranagar",
+   "malleshwaram"
+  ],
+  "tier": "mid",
+  "photo_url": "https://apqepifpphrreyoivvar.supabase.co/storage/v1/object/public/area-photos/shivajinagar.webp",
+  "photo_credit": {
+   "source": "Wikimedia Commons",
+   "author": "Unknown",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Commercial_st.jpg"
+  }
+ }
 ]

@@ -57,6 +57,6 @@ const styles = StyleSheet.create({
   image: { width: 220, height: 220, borderRadius: 12, backgroundColor: tokens.colors.border },
   share: { width: 230, backgroundColor: tokens.colors.surface, borderRadius: 12, overflow: 'hidden' },
   shareImg: { width: 230, height: 110, backgroundColor: tokens.colors.border },
-  shareTitle: { fontWeight: '700', color: tokens.colors.text },
+  shareTitle: { fontFamily: tokens.fonts.bodyBold, color: tokens.colors.text },
   muted: { color: tokens.colors.muted, fontSize: tokens.font.small },
 });

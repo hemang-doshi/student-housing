@@ -8,6 +8,10 @@ export const PROPERTY_FIT_MIN = 60;
 
 export interface PeopleContext {
   swiped: Set<string>;
+  /** The subset of `swiped` that were passes. */
+  passed?: Set<string>;
+  /** Show people the viewer passed on again (likes stay hidden). */
+  includePassed?: boolean;
   blocked: Set<string>;
   demoMode: boolean;
   neighbors: Record<string, string[]>;
@@ -27,7 +31,8 @@ export function rankPeopleForViewer(viewerRow: PersonRow, rows: PersonRow[], ctx
   const viewer = toMatchProfile(viewerRow);
   const byId = new Map<string, { row: PersonRow; profile: MatchProfile }>();
   for (const r of visiblePeople(viewerRow.id, rows, ctx)) {
-    if (!ctx.includeSwiped && ctx.swiped.has(r.id)) continue;
+    const revisit = ctx.includePassed && ctx.passed?.has(r.id);
+    if (!ctx.includeSwiped && !revisit && ctx.swiped.has(r.id)) continue;
     const profile = toMatchProfile(r);
     if (ctx.property) {
       const fit = scoreProperty(profile, toMatchProperty(ctx.property), ctx.neighbors);

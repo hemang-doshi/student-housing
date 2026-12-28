@@ -1,6 +1,6 @@
 import type { LifestyleAnswers } from '../matching/types.ts';
 import { lifestyleChips } from '../matching/chips.ts';
-import type { PublicPerson, PublicProperty } from '../matching/api.ts';
+import type { PublicPerson, PublicProperty, PublicUnit } from '../matching/api.ts';
 import { ageFrom, one, type PersonRow, type PropertyRow } from './rows.ts';
 
 export function toPublicPerson(r: PersonRow, lifestyle: Partial<LifestyleAnswers>): PublicPerson {
@@ -28,5 +28,14 @@ export function toPublicProperty(r: PropertyRow): PublicProperty {
     areaId: r.area_id, lat: r.approx_lat, lng: r.approx_lng, rent: r.rent, deposit: r.deposit, bedrooms: r.bedrooms,
     bathrooms: r.bathrooms, furnished: r.furnished, amenities: r.amenities, houseRules: r.house_rules,
     availableFrom: r.available_from, minLeaseMonths: r.min_lease_months, photos: r.photos, verified: r.verified,
+    source: r.source ?? 'manual', sourceAttribution: r.source_attribution ?? null, address: r.address ?? null,
+    operator: r.operator ?? null, ownerType: r.owner_type ?? 'unknown', genderPolicy: r.gender_policy ?? 'any',
+    food: r.food ?? null, mealsPerDay: r.meals_per_day ?? null, curfew: r.curfew ? r.curfew.slice(0, 5) : null,
+    depositMonths: r.deposit_months === null || r.deposit_months === undefined ? null : Number(r.deposit_months),
+    lockInMonths: r.lock_in_months ?? null, noticeDays: r.notice_days ?? null, electricity: r.electricity ?? null,
+    maintenance: r.maintenance ?? null, brokerage: r.brokerage ?? null, rentIsEstimate: r.rent_is_estimate ?? false,
+    detailsUnconfirmed: r.details_unconfirmed ?? false, availabilityConfirmedAt: r.availability_confirmed_at ?? null,
+    units: [...(r.units ?? [])].sort((a, b) => a.rent - b.rent)
+      .map((u) => ({ kind: u.kind as PublicUnit['kind'], ac: u.ac, rent: u.rent, deposit: u.deposit })),
   };
 }

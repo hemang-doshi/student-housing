@@ -32,7 +32,7 @@ export default function ShareProperty() {
         ListEmptyComponent={<Body muted>You need a match before you can share homes.</Body>}
         renderItem={({ item }) => (
           <Pressable onPress={() => share(item.conversationId)} style={{ paddingVertical: 14 }} accessibilityRole="button">
-            <Text style={{ fontSize: tokens.font.body, fontWeight: '700', color: tokens.colors.text }}>{item.other.firstName}</Text>
+            <Text style={{ fontSize: tokens.font.body, fontFamily: tokens.fonts.bodyBold, color: tokens.colors.text }}>{item.other.firstName}</Text>
           </Pressable>
         )}
       />

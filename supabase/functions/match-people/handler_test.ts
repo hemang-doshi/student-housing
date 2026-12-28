@@ -42,3 +42,10 @@ Deno.test('propertyId keeps only people whose preferences fit that home', () => 
   const r = rankPeopleForViewer({ ...viewer, preferences: { ...viewer.preferences!, budget_min: 5000, budget_max: 20000 } }, rows, { ...base, property: home });
   assertEquals(r.results.map((x) => x.person.id), ['fits']);
 });
+
+Deno.test('includePassed brings back people you passed, never people you liked', () => {
+  const rows = [personRow({ id: 'liked' }), personRow({ id: 'passed' }), personRow({ id: 'fresh' })];
+  const ctx = { ...base, swiped: new Set(['liked', 'passed']), passed: new Set(['passed']) };
+  assertEquals(rankPeopleForViewer(viewer, rows, ctx).results.map((x) => x.person.id), ['fresh']);
+  assertEquals(rankPeopleForViewer(viewer, rows, { ...ctx, includePassed: true }).results.map((x) => x.person.id).sort(), ['fresh', 'passed']);
+});

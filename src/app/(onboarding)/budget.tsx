@@ -15,7 +15,7 @@ export default function Budget() {
   return (
     <StepScaffold step="budget" title="What's your monthly budget?" subtitle="Your share of the rent, per month."
       canContinue={budgetSchema.safeParse({ min: draft.budgetMin, max: draft.budgetMax }).success}>
-      <Text style={{ fontSize: 28, fontWeight: '800', color: tokens.colors.text, textAlign: 'center' }}>
+      <Text style={{ fontSize: 28, fontFamily: tokens.fonts.display, color: tokens.colors.text, textAlign: 'center' }}>
         {formatINR(draft.budgetMin)} – {formatINR(draft.budgetMax)}
       </Text>
       <View style={{ alignItems: 'center', marginTop: tokens.spacing.lg }}>

@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Gesture, GestureDetector, GestureHandlerRootView } from 'react-native-gesture-handler';
+import Animated, { runOnJS, useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
 
 import { useSession } from '@/auth/SessionProvider';
 import { useBlock } from '@/hooks/useBlock';
@@ -50,10 +52,24 @@ export function ReportSheet({ visible, userId, name, onClose, onBlocked }: {
     onClose();
   }
 
+  // Swipe the sheet down to dismiss it; a short drag springs back.
+  const dy = useSharedValue(0);
+  const drag = Gesture.Pan()
+    .activeOffsetY(10)
+    .onUpdate((e) => { dy.set(Math.max(e.translationY, 0)); })
+    .onEnd((e) => {
+      if (e.translationY > 120 || e.velocityY > 800) { dy.set(0); runOnJS(close)(); }
+      else dy.set(withSpring(0, { damping: 18, stiffness: 200 }));
+    });
+  const sheetStyle = useAnimatedStyle(() => ({ transform: [{ translateY: dy.get() }] }));
+
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={close}>
-      <Pressable style={styles.backdrop} onPress={close} />
-      <View style={styles.sheet}>
+      <GestureHandlerRootView style={{ flex: 1 }}>
+      <Pressable style={styles.backdrop} onPress={close} accessibilityRole="button" accessibilityLabel="Close" />
+      <GestureDetector gesture={drag}>
+      <Animated.View style={[styles.sheet, sheetStyle]}>
+        <View style={styles.grabber} />
         {sent ? (
           <>
             <Text style={styles.title}>Thanks for telling us</Text>
@@ -70,13 +86,16 @@ export function ReportSheet({ visible, userId, name, onClose, onBlocked }: {
         <ErrorText>{error}</ErrorText>
         <Button label={sent ? `Also block ${name}` : `Block ${name}`} variant="danger" onPress={doBlock} loading={busy && sent} />
         <Button label="Cancel" variant="ghost" onPress={close} />
-      </View>
+      </Animated.View>
+      </GestureDetector>
+      </GestureHandlerRootView>
     </Modal>
   );
 }
 
 const styles = StyleSheet.create({
-  backdrop: { flex: 1, backgroundColor: '#0006' },
+  backdrop: { flex: 1, backgroundColor: tokens.colors.scrim },
+  grabber: { alignSelf: 'center', width: 40, height: 5, borderRadius: 3, backgroundColor: tokens.colors.border, marginTop: -8 },
   sheet: { backgroundColor: tokens.colors.bg, padding: tokens.spacing.xl, gap: tokens.spacing.md, borderTopLeftRadius: 24, borderTopRightRadius: 24, paddingBottom: 40 },
-  title: { fontSize: 20, fontWeight: '800', color: tokens.colors.text },
+  title: { fontSize: 20, fontFamily: tokens.fonts.display, color: tokens.colors.text },
 });

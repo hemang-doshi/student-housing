@@ -2,7 +2,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Image } from 'expo-image';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
-import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { BadgeList } from '@/components/Badge';
@@ -10,7 +10,7 @@ import { MatchBreakdown } from '@/components/MatchBreakdown';
 import { budgetText } from '@/components/PersonCard';
 import { MatchPill } from '@/components/PropertyCard';
 import { ReportSheet } from '@/components/ReportSheet';
-import { Body, Button } from '@/components/ui';
+import { Body, Button, DetailSkeleton } from '@/components/ui';
 import { matchApi } from '@/lib/api';
 import { logEvent } from '@/lib/events';
 import { formatMonth } from '@/lib/format';
@@ -28,7 +28,7 @@ export default function PersonPage() {
   useEffect(() => { logEvent('view_profile', id); }, [id]);
 
   const r = q.data?.results[0];
-  if (q.isLoading) return <ActivityIndicator style={{ marginTop: 80 }} color={tokens.colors.primary} />;
+  if (q.isLoading) return <DetailSkeleton />;
   if (!r) {
     return (
       <SafeAreaView style={{ flex: 1, padding: 24, gap: 12 }}>
@@ -48,7 +48,7 @@ export default function PersonPage() {
   return (
     <View style={{ flex: 1, backgroundColor: tokens.colors.bg }}>
       <ScrollView contentContainerStyle={{ paddingBottom: 120 }}>
-        <Image source={{ uri: avatarUrl(p.photoUrl) }} style={{ height: 320, backgroundColor: '#EFEDFF' }} contentFit="cover" />
+        <Image source={{ uri: avatarUrl(p.photoUrl) }} style={{ height: 320, backgroundColor: tokens.colors.primarySoft }} contentFit="cover" />
         <SafeAreaView edges={['top']} style={styles.top} pointerEvents="box-none">
           <Pressable onPress={() => router.back()} style={styles.round} accessibilityLabel="Back"><Text style={{ fontSize: 18 }}>‹</Text></Pressable>
           <Pressable onPress={() => setReporting(true)} style={styles.round} accessibilityLabel="Report or block"><Text>⋯</Text></Pressable>
@@ -91,9 +91,9 @@ const styles = StyleSheet.create({
   top: { position: 'absolute', left: 0, right: 0, top: 0, flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: 16 },
   round: { backgroundColor: 'rgba(255,255,255,0.92)', width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center', marginTop: 8 },
   body: { padding: tokens.spacing.xl, gap: 6 },
-  name: { fontSize: 26, fontWeight: '800', color: tokens.colors.text },
+  name: { fontSize: 26, fontFamily: tokens.fonts.display, color: tokens.colors.text },
   muted: { color: tokens.colors.muted, fontSize: tokens.font.small },
-  h: { fontSize: 17, fontWeight: '800', color: tokens.colors.text, marginTop: tokens.spacing.xl },
+  h: { fontSize: 17, fontFamily: tokens.fonts.display, color: tokens.colors.text, marginTop: tokens.spacing.xl },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   chip: { backgroundColor: tokens.colors.surface, borderRadius: tokens.radii.pill, paddingHorizontal: 10, paddingVertical: 4, overflow: 'hidden' },
   footer: { position: 'absolute', left: 0, right: 0, bottom: 0, padding: tokens.spacing.lg, backgroundColor: tokens.colors.bg },

@@ -16,6 +16,11 @@ export function scoreProperty(viewer: MatchProfile, p: MatchProperty, neighbors:
   const rent = perPersonRent(p);
   const scores: Partial<Record<HomeCategory, number | null>> = {};
 
+  // gender-restricted PGs: only block a clear mismatch (non-binary / undisclosed viewers still see them)
+  if ((p.genderPolicy === 'women' && viewer.gender === 'male') || (p.genderPolicy === 'men' && viewer.gender === 'female')) {
+    return { compatible: false, blockedBy: 'gender' };
+  }
+
   // budget
   if (has(pr.budgetMax)) {
     const over = (rent - pr.budgetMax) / pr.budgetMax;

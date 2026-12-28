@@ -35,8 +35,8 @@ export default function Splash() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: tokens.colors.primary },
-  logo: { fontSize: 48, fontWeight: '800', color: tokens.colors.primaryText, letterSpacing: -1 },
+  logo: { fontSize: 48, fontFamily: tokens.fonts.display, color: tokens.colors.primaryText, letterSpacing: -1 },
   retry: { marginTop: tokens.spacing.xl, paddingHorizontal: 16, paddingVertical: 10, borderRadius: tokens.radii.pill, backgroundColor: '#ffffff22' },
-  retryText: { color: tokens.colors.primaryText, fontWeight: '600' },
+  retryText: { color: tokens.colors.primaryText, fontFamily: tokens.fonts.bodySemibold },
   tagline: { marginTop: tokens.spacing.sm, fontSize: tokens.font.body, color: tokens.colors.primaryText, opacity: 0.9 },
 });

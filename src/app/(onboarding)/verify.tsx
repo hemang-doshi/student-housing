@@ -2,8 +2,10 @@ import { type Href, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
+
 import { useSession } from '@/auth/SessionProvider';
 import { Body } from '@/components/ui';
+import { haptics } from '@/lib/haptics';
 import { useOnboardingDraft } from '@/onboarding/draft';
 import { saveOnboarding } from '@/onboarding/save';
 import { StepScaffold } from '@/onboarding/StepScaffold';
@@ -31,9 +33,11 @@ export default function Verify() {
     setError(null);
     try {
       await saveOnboarding(session.user.id, useOnboardingDraft.getState().draft, { complete: true });
+      haptics.success(); // end on a high note (peak-end rule)
       reset();
       await refreshProfile();
     } catch (e) {
+      haptics.error();
       setError((e as Error).message ?? 'Could not finish. Try again.');
     } finally {
       setBusy(false);
@@ -67,7 +71,7 @@ export default function Verify() {
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', padding: tokens.spacing.lg, borderRadius: tokens.radii.md,
     borderWidth: 1, borderColor: tokens.colors.border, backgroundColor: tokens.colors.surface },
-  title: { fontSize: tokens.font.body, fontWeight: '700', color: tokens.colors.text },
+  title: { fontSize: tokens.font.body, fontFamily: tokens.fonts.bodyBold, color: tokens.colors.text },
   text: { fontSize: tokens.font.small, color: tokens.colors.muted, marginTop: 2 },
   chev: { fontSize: 24, color: tokens.colors.muted },
 });

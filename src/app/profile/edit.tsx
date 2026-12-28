@@ -2,7 +2,7 @@ import MultiSlider from '@ptomasroos/react-native-multi-slider';
 import type { AccommodationType } from '@matching/types';
 import { useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { ActivityIndicator, Text, useWindowDimensions, View } from 'react-native';
 
 import { useSession } from '@/auth/SessionProvider';
@@ -34,13 +34,13 @@ export default function EditProfile() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    if (!q.data || f) return;
+  // Seed the form once from the loaded profile (state adjusted during render, not in an effect).
+  if (q.data && !f) {
     const { profile: p, prefs } = q.data;
     setF({ firstName: p.first_name ?? '', bio: p.bio ?? '', areas: prefs?.areas ?? [], min: prefs?.budget_min ?? 10000, max: prefs?.budget_max ?? 20000,
       moveIn: prefs?.move_in ?? null, duration: prefs?.duration_months ?? null, types: prefs?.accommodation_types ?? [],
       flatmateGender: prefs?.flatmate_gender === 'same' ? 'same' : 'any' });
-  }, [q.data, f]);
+  }
 
   if (!f || !session) return <Screen><ActivityIndicator color={tokens.colors.primary} /></Screen>;
   const set = (patch: Partial<typeof f>) => setF({ ...f, ...patch });

@@ -53,6 +53,6 @@ const styles = StyleSheet.create({
     borderRadius: tokens.radii.md, borderWidth: 1, borderColor: tokens.colors.border, backgroundColor: tokens.colors.surface },
   selected: { borderColor: tokens.colors.primary, borderWidth: 2 },
   flag: { fontSize: 30 },
-  name: { fontSize: tokens.font.body, fontWeight: '700', color: tokens.colors.text },
+  name: { fontSize: tokens.font.body, fontFamily: tokens.fonts.bodyBold, color: tokens.colors.text },
   note: { fontSize: tokens.font.small, color: tokens.colors.muted },
 });

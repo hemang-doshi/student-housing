@@ -35,6 +35,13 @@ export interface PropertyRow {
   area_id: string; approx_lat: number | null; approx_lng: number | null; rent: number; deposit: number | null; bedrooms: number;
   bathrooms: number; furnished: boolean; amenities: string[]; house_rules: { smoking: boolean; pets: boolean; guests: boolean };
   available_from: string; min_lease_months: number | null; photos: string[]; verified: boolean; is_demo: boolean;
+  // listings v2 (optional so older fixtures stay valid)
+  source?: string; source_attribution?: string | null; address?: string | null; operator?: string | null; owner_type?: string;
+  gender_policy?: 'any' | 'women' | 'men'; food?: 'none' | 'veg' | 'non_veg' | 'both' | null; meals_per_day?: number | null;
+  curfew?: string | null; deposit_months?: number | null; lock_in_months?: number | null; notice_days?: number | null;
+  electricity?: 'included' | 'separate' | null; maintenance?: number | null; brokerage?: number | null;
+  rent_is_estimate?: boolean; details_unconfirmed?: boolean; photo_credits?: unknown[]; availability_confirmed_at?: string | null;
+  units?: Array<{ kind: string; ac: boolean; rent: number; deposit: number | null; beds_available: number | null }>;
 }
 
 /** PostgREST may embed a one-to-one relation as an object or a one-element array. */
@@ -69,7 +76,7 @@ export function toMatchProfile(r: PersonRow): MatchProfile {
 
 export function toMatchProperty(r: PropertyRow): MatchProperty {
   return { id: r.id, listingKind: r.listing_kind, propertyType: r.property_type, areaId: r.area_id, rent: r.rent,
-    bedrooms: r.bedrooms, availableFrom: r.available_from, houseRules: r.house_rules };
+    bedrooms: r.bedrooms, availableFrom: r.available_from, houseRules: r.house_rules, genderPolicy: r.gender_policy };
 }
 
 export function ageFrom(dob: string | null, today = new Date()): number {

@@ -78,7 +78,7 @@ export default function Chat() {
           <TextInput style={styles.input} value={text} onChangeText={setText} placeholder="Message" multiline placeholderTextColor={tokens.colors.muted} />
           <Pressable onPress={() => { const t = text; setText(''); submit({ kind: 'text', body: t }); }} disabled={!text.trim()}
             accessibilityLabel="Send" style={[styles.send, !text.trim() && { opacity: 0.4 }]}>
-            <Text style={{ color: '#fff', fontWeight: '800' }}>↑</Text>
+            <Text style={{ color: '#fff', fontFamily: tokens.fonts.display }}>↑</Text>
           </Pressable>
         </View>
       </KeyboardAvoidingView>
@@ -91,10 +91,10 @@ export default function Chat() {
 const styles = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 16, paddingVertical: 10, borderBottomWidth: 1, borderColor: tokens.colors.border },
   back: { fontSize: 26, color: tokens.colors.primary, width: 32 },
-  name: { fontSize: 17, fontWeight: '800', color: tokens.colors.text },
+  name: { fontSize: 17, fontFamily: tokens.fonts.display, color: tokens.colors.text },
   menu: { backgroundColor: tokens.colors.surface, borderBottomWidth: 1, borderColor: tokens.colors.border },
-  tip: { backgroundColor: '#FFF4D6', borderRadius: 12, padding: 10, marginBottom: 12 },
-  tipText: { color: '#7A5200', fontSize: tokens.font.small },
+  tip: { backgroundColor: tokens.colors.warningSoft, borderRadius: 12, padding: 10, marginBottom: 12 },
+  tipText: { color: tokens.colors.warning, fontSize: tokens.font.small },
   composer: { flexDirection: 'row', alignItems: 'flex-end', gap: 10, padding: 10, borderTopWidth: 1, borderColor: tokens.colors.border, backgroundColor: tokens.colors.surface },
   input: { flex: 1, maxHeight: 120, minHeight: 40, borderRadius: 20, backgroundColor: tokens.colors.bg, paddingHorizontal: 14, paddingTop: 10, fontSize: tokens.font.body, color: tokens.colors.text },
   send: { width: 40, height: 40, borderRadius: 20, backgroundColor: tokens.colors.primary, alignItems: 'center', justifyContent: 'center' },
